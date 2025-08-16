@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Flower-tracker/static/css/main.14bf060f.css",
-    "main.js": "/Flower-tracker/static/js/main.d5020beb.js",
+    "main.js": "/Flower-tracker/static/js/main.18c823f4.js",
     "static/js/453.49f96d51.chunk.js": "/Flower-tracker/static/js/453.49f96d51.chunk.js",
     "index.html": "/Flower-tracker/index.html",
     "main.14bf060f.css.map": "/Flower-tracker/static/css/main.14bf060f.css.map",
-    "main.d5020beb.js.map": "/Flower-tracker/static/js/main.d5020beb.js.map",
+    "main.18c823f4.js.map": "/Flower-tracker/static/js/main.18c823f4.js.map",
     "453.49f96d51.chunk.js.map": "/Flower-tracker/static/js/453.49f96d51.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.14bf060f.css",
-    "static/js/main.d5020beb.js"
+    "static/js/main.18c823f4.js"
   ]
 }
