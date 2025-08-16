@@ -5,7 +5,7 @@ import Dashboard from "./Dashboard";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Flower-tracker">
     <Routes>
        <Route path="/" element={<Login/>}/>
       <Route path="/login" element={<Login/>}/>
